@@ -1,1 +1,1 @@
-Welcome to the brainiac wiki!
+Welcome to the Brainiac wiki!
