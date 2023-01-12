@@ -1,5 +1,5 @@
-## Welcome to the Brainiac wiki!
-
+## Auth
+#### Future implementation includes Google, personal sign-up/login
 
 ### Current Feature List:
 #### 1) Create/Delete Decks
